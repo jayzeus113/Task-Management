@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskManager</title>
+    <link rel="stylesheet" href="app.css">
+</head>
+<body>
+    <div class="container">
+        <header class="heading">
+            <h1>Task Tracker Application</h1>
+        </header>
+
+        <main>
+            <div class="add-task-container">
+                <div class="title-container">
+                    <label for="title">Title</label>
+                    <div class="title-input-container">
+                        <input type="text" name="add" id="add-task-input" placeholder="Add Task Title" aria-labelledby="add-btn">
+                        <button onclick="AddTask()" class="add-btn">Add</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="show-tasks-btn-container">
+                <button id="show-task-button" onclick="showTasks()">Show Tasks</button>
+            </div>
+    
+            <div class="task-container">
+                <div class="task-list-container">
+                    <ul id="task-list"></ul>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+<script src="index.js"></script>
+</html>
